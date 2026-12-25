@@ -8,3 +8,6 @@
 
 Debug/
 Release/
+
+# CMSIS Drivers
+Drivers/CMSIS/
